@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Socket.IO Chat (Minimal)</title>
+    <style>
+      body {
+        font-family: system-ui, sans-serif;
+        margin: 0;
+        display: grid;
+        grid-template-rows: auto 1fr auto;
+        height: 100vh;
+      }
+      header,
+      footer {
+        padding: 0.75rem 1rem;
+        background: #0d1117;
+        color: #c9d1d9;
+      }
+      main {
+        display: grid;
+        grid-template-columns: 220px 1fr;
+        gap: 1rem;
+        padding: 1rem;
+      }
+      #users {
+        border-right: 1px solid #e5e7eb;
+        padding-right: 1rem;
+        overflow: auto;
+      }
+      #messages {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+      }
+      #log {
+        flex: 1;
+        overflow: auto;
+        border: 1px solid #e5e7eb;
+        padding: 0.5rem;
+        border-radius: 8px;
+        background: #fff;
+      }
+      .system {
+        color: #6b7280;
+        font-style: italic;
+      }
+      .message {
+        margin: 0.25rem 0;
+      }
+      form {
+        display: flex;
+        gap: 0.5rem;
+        margin-top: 0.5rem;
+      }
+      input[type="text"] {
+        flex: 1;
+        padding: 0.5rem;
+        border: 1px solid #e5e7eb;
+        border-radius: 8px;
+      }
+      button {
+        padding: 0.5rem 0.75rem;
+        border: none;
+        background: #2563eb;
+        color: white;
+        border-radius: 8px;
+        cursor: pointer;
+      }
+      button:hover {
+        background: #1d4ed8;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <strong>Socket.IO Chat</strong>
+    </header>
+
+    <main>
+      <aside>
+        <h3>Brugere</h3>
+        <ul id="users"></ul>
+        <hr />
+        <label for="username">Dit navn</label>
+        <input id="username" type="text" placeholder="F.eks. Pirat 1" />
+        <button id="joinBtn">Join</button>
+      </aside>
+
+      <section id="messages">
+        <div id="log" aria-live="polite"></div>
+        <form id="form" autocomplete="off">
+          <input id="input" type="text" placeholder="Skriv en besked..." />
+          <button type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>Minimal demo · Socket.IO + Express</footer>
+
+    <!-- Socket.IO klient -->
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="client.js" type="module"></script>
+  </body>
+</html>

@@ -1,0 +1,30 @@
+{
+  "name": "web-socketio-basic-chat-app",
+  "version": "1.0.0",
+  "description": "Basic chat application using WebSocket and Socket.IO",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/coding-pirates-denmark/web-socketio-basic-chat-app.git"
+  },
+  "keywords": [
+    "web",
+    "socketio",
+    "basic-chat-app"
+  ],
+  "author": "Jonas Bak Phillipson",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/coding-pirates-denmark/web-socketio-basic-chat-app/issues"
+  },
+  "homepage": "https://github.com/coding-pirates-denmark/web-socketio-basic-chat-app#readme",
+  "dependencies": {
+    "express": "^5.2.1",
+    "socket.io": "^4.8.3"
+  }
+}
