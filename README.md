@@ -2,6 +2,14 @@
 
 En super enkel chat‑app, som du selv kan køre på din computer.
 
+## 🎥 Demo
+
+
+Her kan du se, hvordan chatten virker:
+
+![Chat demo](public/demo.gif)
+
+
 ## 🚀 Sådan starter du chatten
 
 ### 1. Installér Node.js
